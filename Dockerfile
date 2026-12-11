@@ -1,8 +1,11 @@
 # full path ke url docker
+FROM docker.io/library/oven/bun:1 AS build
+WORKDIR /app
+COPY package.json bun.lock ./
+RUN bun install --frozen-lockfile
+COPY . .
+RUN bun run build
+
 FROM docker.io/library/nginx:alpine
-
-# Copy f ke dir default nginx
-COPY . /usr/share/nginx/html
-
-# expose p 8080
+COPY --from=build /app/dist /usr/share/nginx/html
 EXPOSE 80

@@ -4,10 +4,12 @@ import sharp from "sharp";
 // Ukuran diset sesuai pemakaian di halaman:
 //  - logo : tampil ~71x40px            -> 320px lebar (tetap tajem di retina)
 //  - foto : tampil ~206px di kartu,
-//           maks 720px di lightbox     -> 1280px lebar
+//           maks 720px di lightbox     -> 720px lebar
 const targets = [
-  { input: "assets/icons/wiplogo.png", output: "assets/icons/wiplogo.webp", width: 320, quality: 90 },
-  { input: "assets/images/wipngajar0.jpeg", output: "assets/images/wipngajar0.webp", width: 1280, quality: 80 },
+  { input: "src/assets/icons/canva.png", output: "src/assets/icons/canva.webp", width: 128, quality: 82 },
+  { input: "src/assets/icons/mads.png", output: "src/assets/icons/mads.webp", width: 128, quality: 82 },
+  { input: "src/assets/icons/mkrt.png", output: "src/assets/icons/mkrt.webp", width: 128, quality: 82 },
+  { input: "src/assets/icons/vsc.png", output: "src/assets/icons/vsc.webp", width: 128, quality: 82 },
 ];
 
 const kb = (bytes) => `${(bytes / 1024).toFixed(1)} KB`;

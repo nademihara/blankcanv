@@ -1,11 +1,10 @@
 /** @type {import('tailwindcss').Config} */
-module.exports = {
+export default {
   // File yang di-scan buat nyari utility class yang kepakai.
   // Kalau nambah class Tailwind baru di file ini, pastiin masuk daftar sini.
   content: [
-    "./*.html",
-    "./layout/*.html",
-    "./src/**/*.{js,html}",
+    "./index.html",
+    "./src/**/*.{vue,js,ts,jsx,tsx,html}",
   ],
   theme: {
     extend: {
